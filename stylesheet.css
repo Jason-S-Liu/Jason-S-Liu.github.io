@@ -59,16 +59,16 @@ h2 { margin: 0 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--rule)
 h3 { margin: 28px 0 18px; font-size: 19px; font-weight: 700; }
 h4 { margin: 0; font-size: 16px; line-height: inherit; font-weight: 700; }
 
-/* Profile: centered name/contact, introduction left and portrait right. */
-.profile { display: grid; grid-template-columns: minmax(0, 1fr) 32%; column-gap: 40px; align-items: start; }
+/* Profile: centered name/contact, portrait left and introduction right. */
+.profile { display: grid; grid-template-columns: 32% minmax(0, 1fr); column-gap: 40px; align-items: start; }
 .profile h1 { grid-column: 1 / -1; grid-row: 1; color: var(--name); text-align: center; }
 .name-english { font-family: inherit; }
 .name-chinese { margin-left: .12em; font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif; font-weight: 400; white-space: nowrap; }
 .contact-line { grid-column: 1 / -1; grid-row: 2; margin: 8px 0 36px; color: var(--muted); text-align: center; overflow-wrap: anywhere; }
-.bio { grid-column: 1; grid-row: 3; min-width: 0; text-align: justify; }
+.bio { grid-column: 2; grid-row: 3; min-width: 0; text-align: justify; }
 .bio p { margin-bottom: 20px; }
 .bio u { text-decoration: none; }
-.profile-card { grid-column: 2; grid-row: 3; min-width: 0; }
+.profile-card { grid-column: 1; grid-row: 3; min-width: 0; }
 .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--portrait-shadow); }
 .bio .profile-links { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px 0; margin: 26px 0 0; line-height: 1.55; text-align: center; }
 .profile-links > a, .profile-links > button { position: relative; display: inline-block; padding: 2px 9px; font: inherit; color: var(--link); white-space: nowrap; }
