@@ -59,7 +59,7 @@ footer { margin-top: 40px; padding: 20px 0; border-top: 1px solid var(--border);
 @media (max-width: 640px) {
  main { width: calc(100% - 36px); margin-top: 26px; }
  .profile { grid-template-columns: 1fr; gap: 22px; }
- .portrait { width: 150px; height: 210px; }
+ .portrait { width: 150px; height: auto; }
  h1 { font-size: 30px; margin-bottom: 0; }
  .bio { text-align: left; }
  .profile-links { margin-bottom: 0; }
@@ -163,7 +163,7 @@ html[lang="zh-CN"] .profile h1 { font-weight: 300; }
  .site-nav > a::after, .site-nav .nav-menu > summary::after, .blog-tabs > a::after { transition: none; }
 }
 
-.profile-links { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+.profile-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 15px 10px; max-width: 240px; margin: 0 auto; }
 .profile-links > a, .profile-links > button { display: inline-flex; flex-direction: column; align-items: center; gap: 5px; font-size: 12px; line-height: 1.5; color: var(--ink); }
 .profile-links > button[hidden] { display: none; }
 .profile-links svg { width: 29px; height: 29px; }

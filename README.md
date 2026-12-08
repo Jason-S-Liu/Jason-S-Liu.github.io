@@ -10,7 +10,7 @@ https://github.com/jonbarron/jonbarron.github.io
 - `stylesheet.css`: responsive typography, profile layout, and publication list
 - `cv/`: Awesome-CV source for your CV
 - `data/ShijieLiu-CV.pdf`: the PDF linked from the homepage
-- `images/ShijieLiu.jpg`: current profile portrait
+- `images/ShijieLiu-202612.webp`: current square profile portrait
 - `images/particle_wake.png`: replace or add paper thumbnails
 - `data/`: put your CV PDF, bio text, BibTeX files, and other downloadable files here, then update the links in `index.html`
 - `CNAME`: custom domain, currently `shijieliu.com`
