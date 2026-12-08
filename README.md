@@ -1,6 +1,6 @@
 # shijieliu.com
 
-This is a GitHub Pages academic homepage for Shijie Liu. The current layout is inspired by https://tairanhe.com/, with design lineage from Jon Barron:
+This is a GitHub Pages academic homepage for Shijie Liu. The Lato typography, color palette, and profile layout are inspired by https://jasonjzliu.com/, with earlier design lineage from https://tairanhe.com/ and Jon Barron:
 
 https://github.com/jonbarron/jonbarron.github.io
 
