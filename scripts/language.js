@@ -9,8 +9,13 @@
     entries.push({element, en: element.innerHTML, zh: element.dataset.zh});
   }
   const publicationLabels = [...document.querySelectorAll('.paper-links a, .paper-links button, .paper-details summary')]
-    .map(element => ({element, en: element.textContent}));
-  const labels = {pdf: 'PDF', publisher: '期刊／会议页面', abstract: '摘要', bibtex: 'BibTeX'};
+    .map(element => ({element, key: element.dataset.paperAction || element.textContent.trim().toLowerCase(), en: element.textContent}));
+  const labels = {
+    pdf: {en: 'Paper', zh: 'PDF'},
+    publisher: {en: 'Publisher', zh: '期刊／会议页面'},
+    abstract: {en: 'Abstract', zh: '摘要'},
+    bibtex: {en: 'BibTeX', zh: 'BibTeX'}
+  };
   const switcher = document.querySelector('.language-switch');
   const buttons = switcher.querySelectorAll('button');
   const navigation = document.querySelector('nav');
@@ -33,8 +38,8 @@
       // The email reveal button is intentionally removed after use.
       if (entry.element.isConnected) entry.element.innerHTML = zh ? entry.zh : entry.en;
     }
-    for (const {element, en} of publicationLabels) {
-      element.textContent = zh ? (labels[en] || en) : en;
+    for (const {element, key, en} of publicationLabels) {
+      element.textContent = labels[key]?.[zh ? 'zh' : 'en'] || en;
     }
     for (const button of buttons) {
       button.setAttribute('aria-pressed', String(button.dataset.language === language));

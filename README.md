@@ -11,6 +11,7 @@ https://github.com/jonbarron/jonbarron.github.io
 - `cv/`: Awesome-CV source for your CV
 - `data/ShijieLiu-CV.pdf`: the PDF linked from the homepage
 - `images/ShijieLiu-202612.webp`: current square profile portrait
+- `images/icons/`: Font Awesome Free 6.4.0 publication-button SVGs; attribution and license are kept with the assets
 - `images/particle_wake.png`: replace or add paper thumbnails
 - `data/`: put your CV PDF, bio text, BibTeX files, and other downloadable files here, then update the links in `index.html`
 - `CNAME`: custom domain, currently `shijieliu.com`
@@ -78,6 +79,6 @@ Blog landing pages: `blog/index.html`, `blog/tech/index.html`, `blog/notes/index
 
 ## Homepage organization
 
-The top bar is shared by the homepage and blog archives: Home, News, Publications, Experience, Awards, Service, Blog. Experience contains Education and an Internships heading with no entries yet. Service groups journal reviewing, teaching and conference volunteering. Legacy `#education`, `#honors` and `#teaching` anchors remain valid.
+The top bar is shared by the homepage and blog archives: Home, News, Publications, Experience, Awards, Service, Blog. Experience contains Education. Service groups journal reviewing, teaching and conference volunteering. Legacy `#education`, `#honors` and `#teaching` anchors remain valid.
 
 Publications, Experience and Service expose their existing subsections through dropdown menus. Home, News and Awards remain direct links. Blog menus and category tabs show only Tech and Notes; `/blog/` remains available for existing bookmarks. Dropdowns support click/touch, Escape, outside clicks and closing after selection.

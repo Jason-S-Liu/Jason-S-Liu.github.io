@@ -7,6 +7,7 @@ for (const paper of document.querySelectorAll('.publication')) {
     const divider = document.createElement('span');
     details.id = `${paper.id}-details-${index}`;
     button.type = 'button';
+    button.dataset.paperAction = summary.textContent.trim().toLowerCase();
     button.textContent = summary.textContent;
     button.setAttribute('aria-controls', details.id);
     button.setAttribute('aria-expanded', String(details.open));

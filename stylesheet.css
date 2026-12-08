@@ -14,6 +14,12 @@
  --rule: #e6edf5;
  --shadow: 0 18px 50px rgba(42, 58, 84, .10);
  --portrait-shadow: 0 16px 32px rgba(38, 52, 73, .16);
+ --paper-title: #102a43;
+ --paper-authors: #4b5563;
+ --paper-control: #111827;
+ --paper-control-border: #d1d5db;
+ --paper-control-hover: #f3f4f6;
+ --paper-control-hover-border: #cbd5f5;
 }
 :root[data-theme="dark"] {
  color-scheme: dark;
@@ -30,6 +36,12 @@
  --rule: #2b394c;
  --shadow: 0 18px 50px rgba(0, 0, 0, .22);
  --portrait-shadow: 0 16px 32px rgba(0, 0, 0, .24);
+ --paper-title: #e1ecf8;
+ --paper-authors: #b2bfd0;
+ --paper-control: #edf3fa;
+ --paper-control-border: #52647c;
+ --paper-control-hover: #263448;
+ --paper-control-hover-border: #8ca8ce;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -82,12 +94,21 @@ time { font-variant-numeric: tabular-nums; }
 .text-preview > span:first-child { font-size: 36px; letter-spacing: 3px; font-weight: 700; }
 .text-preview small { font-size: 13px; }
 .paper-copy { min-width: 0; }
-.authors { margin: 4px 0 0; }
-.venue { margin: 2px 0 12px; color: var(--muted); }
+.paper-copy h4 a { color: var(--paper-title); }
+.paper-copy h4 a:hover { color: var(--hover); }
+.authors { margin: 4px 0 0; color: var(--paper-authors); }
+.authors strong { color: var(--ink); }
+.venue { margin: 7px 0 4px; color: var(--ink); }
 .venue em { font-style: normal; }
-.paper-links { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 0; }
-.paper-links > a, .paper-links > button { display: inline-block; padding: 3px 8px; color: var(--link); background: var(--page); border: 1px solid var(--border); border-radius: 4px; font: inherit; font-size: 13px; line-height: 1.5; cursor: pointer; }
-.paper-links > a:hover, .paper-links > button:hover { color: var(--hover); background: var(--surface); }
+.paper-links { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; margin: 4px 0; }
+.paper-links > a, .paper-links > button { display: inline-flex; align-items: center; justify-content: flex-start; gap: 4px; min-height: 25px; padding: 3px 5px; color: var(--paper-control); background: var(--page); border: 1px solid var(--paper-control-border); border-radius: 4px; font: inherit; font-size: 13px; font-weight: 500; line-height: 1.2; white-space: nowrap; cursor: pointer; transition: background-color .15s ease, border-color .15s ease; }
+.paper-links > a:hover, .paper-links > button:hover, .paper-links > a:focus-visible, .paper-links > button:focus-visible { color: var(--paper-control); background: var(--paper-control-hover); border-color: var(--paper-control-hover-border); }
+/* Decorative SVG masks keep the icons intact when language.js updates labels. */
+.paper-links > [data-paper-action]::before { content: ''; display: block; flex: 0 0 14px; width: 14px; height: 14px; background-color: currentColor; -webkit-mask: var(--paper-icon) center / contain no-repeat; mask: var(--paper-icon) center / contain no-repeat; }
+.paper-links > [data-paper-action="pdf"] { --paper-icon: url('/images/icons/fa-file-pdf.svg'); }
+.paper-links > [data-paper-action="publisher"] { --paper-icon: url('/images/icons/fa-globe.svg'); }
+.paper-links > [data-paper-action="abstract"] { --paper-icon: url('/images/icons/fa-file-lines.svg'); }
+.paper-links > [data-paper-action="bibtex"] { --paper-icon: url('/images/icons/fa-quote-right.svg'); }
 .paper-links > span { display: none; }
 .paper-details { margin: 0; }
 details { margin: 4px 0; }
@@ -100,7 +121,7 @@ details > p { margin: 14px 0; text-align: justify; }
 pre { margin-bottom: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; line-height: 1.6; }
 .service-list { padding-left: 22px; }
 .service-list li { margin-bottom: 10px; }
-#education, #honors, #teaching, #journal-articles, #conference-proceedings, #internships, #reviewing, #conference-volunteer { scroll-margin-top: 24px; }
+#education, #honors, #teaching, #journal-articles, #conference-proceedings, #reviewing, #conference-volunteer { scroll-margin-top: 24px; }
 
 /* Shared navigation retains the language, theme and submenu controls. */
 nav { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; padding: 12px 0; font-size: 15px; }
@@ -176,6 +197,7 @@ footer { margin-top: 44px; padding: 22px 0 0; border-top: 1px solid var(--rule);
  .publication { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 24px 0; }
  .paper-preview { width: min(100%, 360px); margin: auto; }
  .paper-preview img { max-height: 230px; }
+ .paper-links > a, .paper-links > button { min-height: 24px; font-size: 12px; }
  details > p { text-align: left; }
  .bio, .paper-copy, section, footer { overflow-wrap: anywhere; }
  .blog-header { padding-top: 6px; }
@@ -183,5 +205,5 @@ footer { margin-top: 44px; padding: 22px 0 0; border-top: 1px solid var(--rule);
 }
 @media (prefers-reduced-motion: reduce) {
  html { scroll-behavior: auto; }
- a, .site-nav > a::after, .site-nav .nav-menu > summary::after, .blog-tabs > a::after { transition: none; }
+ a, .paper-links > button, .site-nav > a::after, .site-nav .nav-menu > summary::after, .blog-tabs > a::after { transition: none; }
 }
