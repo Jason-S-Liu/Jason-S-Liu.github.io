@@ -79,6 +79,6 @@ Blog landing pages: `blog/index.html`, `blog/tech/index.html`, `blog/notes/index
 
 ## Homepage organization
 
-The top bar is shared by the homepage and blog archives: Home, News, Publications, Experience, Awards, Service, Blog. Experience contains Education. Service groups journal reviewing, teaching and conference volunteering. Legacy `#education`, `#honors` and `#teaching` anchors remain valid.
+The top bar is shared by the homepage and blog archives: Home, News, Publications, Awards, Service, Blog. Service groups journal reviewing, teaching and conference volunteering. Legacy `#honors` and `#teaching` anchors remain valid.
 
-Publications, Experience and Service expose their existing subsections through dropdown menus. Home, News and Awards remain direct links. Blog menus and category tabs show only Tech and Notes; `/blog/` remains available for existing bookmarks. Dropdowns support click/touch, Escape, outside clicks and closing after selection.
+Publications and Service expose their existing subsections through dropdown menus. Home, News and Awards remain direct links. Blog menus and category tabs show only Tech and Notes; `/blog/` remains available for existing bookmarks. Dropdowns support click/touch, Escape, outside clicks and closing after selection.
